@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "game": "Silver Palace",
+  "engine": "Unreal Engine 5.4",
+  "fmodel_profile": "GAME_SilverPalace",
+  "region": "global",
+  "region_label": "PC Global",
+  "build": "1.0.1.3",
+  "package_version": null,
+  "release_date": "2026-12-15",
+  "release_tag": "v1.0.1.3-r2",
+  "status": "archived",
+  "verification_status": "verified",
+  "extractor": "BaiNingBing673",
+  "extraction_method": "Live PC client runtime keychain dump + directory index decryption check",
+  "main_static_key": "0x3389B9E5E78537D4E1F2A5955DDB390DE62A20AF5AED733E52B1FC7C93E2F6BA",
+  "archives": {
+    "total": 1430,
+    "pak": 718,
+    "utoc": 712,
+    "verified_encrypted": null,
+    "unencrypted": null,
+    "main_key": 501,
+    "dynamic_key": 929
+  },
+  "keys": {
+    "unique_dynamic": 593,
+    "missing": 0,
+    "failed_verification": 0
+  },
+  "files": {
+    "aes_endpoint": "aes_endpoint.json",
+    "fmodel_keys": "fmodel_keys.json",
+    "keys_list": "keys.txt"
+  },
+  "known_quirks": [
+    "Initial v1.0.1.3 release covered 336 .utoc dynamic keys only; superseded the same day by v1.0.1.3-r2 covering all 593 .pak and .utoc GUIDs."
+  ]
+}

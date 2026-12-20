@@ -1,0 +1,35 @@
+name: Missing or Invalid Key / FModel Error
+description: Report a failing archive, mismatched GUID, or FModel parsing error
+title: "[Key Issue]: "
+labels: ["bug"]
+body:
+  - type: input
+    id: build_version
+    attributes:
+      label: Game Build & FModel Version
+      placeholder: "Game 1.0.1.16 | FModel 4.4.4.0 (394a244)"
+    validations:
+      required: true
+  - type: input
+    id: profile
+    attributes:
+      label: Selected FModel UE Version / Profile
+      placeholder: "Silver Palace (GAME_SilverPalace)"
+    validations:
+      required: true
+  - type: textarea
+    id: archive_and_log
+    attributes:
+      label: Failing Archive Name, GUID, and FModel Log
+      description: Paste the exact .pak/.utoc filename, GUID shown in AES Manager, and exact [ERR]/[WRN] lines
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Confirmations
+      options:
+        - label: I verified the archive is not one of the 4 known >128-char mountPointLength CUE4Parse patches (pakchunk27AA/27AB/27BB).
+          required: true
+        - label: I did NOT attach any game assets or copyrighted files.
+          required: true

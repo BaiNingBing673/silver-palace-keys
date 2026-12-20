@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: FModel Setup & Troubleshooting
+    url: https://github.com/BaiNingBing673/silver-palace-keys#troubleshooting
+    about: Check common FModel setup errors (including GAME_SilverPalace and the 128-char mountPointLength limit) before opening an issue.
+  - name: Developer Integration Guide
+    url: https://github.com/BaiNingBing673/silver-palace-keys/blob/main/docs/INTEGRATION.md
+    about: Schemas, stable raw URLs, and GUID conversion reference.
