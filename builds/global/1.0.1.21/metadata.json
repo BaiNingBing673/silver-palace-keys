@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "game": "Silver Palace",
+  "engine": "Unreal Engine 5.4",
+  "fmodel_profile": "GAME_SilverPalace",
+  "region": "global",
+  "region_label": "PC Global (glb_release)",
+  "build": "1.0.1.21",
+  "package_version": "1.0.1.0",
+  "release_date": "2026-12-24",
+  "release_tag": "v1.0.1.21",
+  "status": "latest",
+  "verification_status": "verified",
+  "extractor": "BaiNingBing673",
+  "extraction_method": "SilverKeyDumper (read-only AES-NI keychain dump + directory index decryption check)",
+  "main_static_key": "0x3389B9E5E78537D4E1F2A5955DDB390DE62A20AF5AED733E52B1FC7C93E2F6BA",
+  "archives": {
+    "total": 1883,
+    "pak": 953,
+    "utoc": 930,
+    "verified_encrypted": 1581,
+    "unencrypted": 302,
+    "main_key": 650,
+    "dynamic_key": 1233
+  },
+  "keys": {
+    "unique_dynamic": 740,
+    "missing": 0,
+    "failed_verification": 0
+  },
+  "files": {
+    "aes_endpoint": "aes_endpoint.json",
+    "fmodel_keys": "fmodel_keys.json",
+    "keys_list": "keys.txt"
+  },
+  "known_quirks": [
+    "Silver Palace 1.0.x adds 8 custom bytes before FIoContainerHeaderSoftPackageReferences; FModel requires build 2026-12-14+ (394a244 / CUE4Parse cdfa8a2+) with the Silver Palace (GAME_SilverPalace) profile.",
+    "4 environment patch .utoc archives have mountPointLength > 128 chars (136-151 chars) and fail CUE4Parse's hardcoded MAX_MOUNTPOINT_TEST_LENGTH=128 check in FModel despite valid AES keys."
+  ]
+}

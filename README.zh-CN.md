@@ -2,9 +2,9 @@
 
 [English](README.md) | **简体中文** | [Tiếng Việt](README.vi.md)
 
-[![Build](https://img.shields.io/badge/Build-1.0.1.16%20(Global)-2ea44f?style=flat-square)](https://github.com/BaiNingBing673/silver-palace-keys/releases/tag/v1.0.1.16)
-[![Keys](https://img.shields.io/badge/Dynamic%20Keys-678%20%2B%20Main-0969da?style=flat-square)](aes_endpoint.json)
-[![Archives](https://img.shields.io/badge/Archives-1%2C691%20(100%25)-0969da?style=flat-square)](keys.txt)
+[![Build](https://img.shields.io/badge/Build-1.0.1.21%20(Global)-2ea44f?style=flat-square)](https://github.com/BaiNingBing673/silver-palace-keys/releases/tag/v1.0.1.21)
+[![Keys](https://img.shields.io/badge/Dynamic%20Keys-740%20%2B%20Main-0969da?style=flat-square)](aes_endpoint.json)
+[![Archives](https://img.shields.io/badge/Archives-1%2C883%20(100%25)-0969da?style=flat-square)](keys.txt)
 [![Engine](https://img.shields.io/badge/Engine-UE%205.4%20(IoStore)-6e7681?style=flat-square)](https://github.com/FabianFG/CUE4Parse)
 [![License](https://img.shields.io/badge/License-CC0--1.0-6e7681?style=flat-square)](LICENSE)
 
@@ -18,27 +18,28 @@
 
 | 区服 | 游戏版本 | 资源包版本 | 更新日期 | 归档数（`.pak` / `.utoc`） | 动态密钥数 | 验证状态 | 归档快照 |
 |---|---|---|---|---:|---:|---|---|
-| **PC Global** (`glb_release`) | `1.0.1.16` | `1.0.1.0` | `2026-12-20` | `1,691`（`855` / `836`） | `678`（+ 主密钥） | 已验证（缺失 `0`） | [最新（根目录）](.) · [`builds/global/1.0.1.16`](builds/global/1.0.1.16) · [`v1.0.1.16`](https://github.com/BaiNingBing673/silver-palace-keys/releases/tag/v1.0.1.16) |
+| **PC Global** (`glb_release`) | `1.0.1.21` | `1.0.1.0` | `2026-12-24` | `1,883`（`953` / `930`） | `740`（+ 主密钥） | 已验证（缺失 `0`） | [最新（根目录）](.) · [`builds/global/1.0.1.21`](builds/global/1.0.1.21) · [`v1.0.1.21`](https://github.com/BaiNingBing673/silver-palace-keys/releases/tag/v1.0.1.21) |
+| **PC Global** (`glb_release`) | `1.0.1.16` | `1.0.1.0` | `2026-12-20` | `1,691`（`855` / `836`） | `678`（+ 主密钥） | 已验证（缺失 `0`） | [`builds/global/1.0.1.16`](builds/global/1.0.1.16) · [`v1.0.1.16`](https://github.com/BaiNingBing673/silver-palace-keys/releases/tag/v1.0.1.16) |
 | **PC Global** | `1.0.1.3` | — | `2026-12-15` | `1,430`（`718` / `712`） | `593`（+ 主密钥） | 已验证（缺失 `0`） | [`builds/global/1.0.1.3`](builds/global/1.0.1.3) · [`v1.0.1.3-r2`](https://github.com/BaiNingBing673/silver-palace-keys/releases/tag/v1.0.1.3-r2) |
 
 机器可读版本索引：[`builds/index.json`](builds/index.json)。
 
-### `1.0.1.16` 版本明细
-- **归档总数：** `1,691`（`855` `.pak` + `836` `.utoc`）
-- **加密分布：** `1,396` 个已验证加密归档（`585` 个使用静态主密钥，`1,106` 个使用分包动态密钥条目）· `295` 个未加密
-- **唯一动态密钥 GUID：** `678` · **缺失 / 校验失败：** `0`
+### `1.0.1.21` 版本明细
+- **归档总数：** `1,883`（`953` `.pak` + `930` `.utoc`）
+- **加密分布：** `1,581` 个已验证加密归档（`650` 个使用静态主密钥，`1,233` 个使用分包动态密钥条目）· `302` 个未加密
+- **唯一动态密钥 GUID：** `740` · **缺失 / 校验失败：** `0`
 
 ---
 
 ## 数据格式与稳定 URL
 
-根目录文件始终镜像最新已验证的 Global 版本（`1.0.1.16`），确保现有 FModel 配置与脚本不会失效：
+根目录文件始终镜像最新已验证的 Global 版本（`1.0.1.21`），确保现有 FModel 配置与脚本不会失效：
 
 | 文件 | 格式 | 说明 | Raw URL（`main`） |
 |---|---|---|---|
-| [`aes_endpoint.json`](aes_endpoint.json) | `[mainKey, [{guid, key, name}, ...]]` | 静态主密钥 + `678` 条动态密钥，专供 FModel Dynamic AES | [`aes_endpoint.json`](https://raw.githubusercontent.com/BaiNingBing673/silver-palace-keys/refs/heads/main/aes_endpoint.json) |
-| [`fmodel_keys.json`](fmodel_keys.json) | `[{guid, key, name}, ...]` | 纯动态密钥数组（`678` 条，不含主密钥） | [`fmodel_keys.json`](https://raw.githubusercontent.com/BaiNingBing673/silver-palace-keys/refs/heads/main/fmodel_keys.json) |
-| [`keys.txt`](keys.txt) | `<file> \| <GUID> \| <key>` | `1,691` 个归档逐行完整对照表 | [`keys.txt`](https://raw.githubusercontent.com/BaiNingBing673/silver-palace-keys/refs/heads/main/keys.txt) |
+| [`aes_endpoint.json`](aes_endpoint.json) | `[mainKey, [{guid, key, name}, ...]]` | 静态主密钥 + `740` 条动态密钥，专供 FModel Dynamic AES | [`aes_endpoint.json`](https://raw.githubusercontent.com/BaiNingBing673/silver-palace-keys/refs/heads/main/aes_endpoint.json) |
+| [`fmodel_keys.json`](fmodel_keys.json) | `[{guid, key, name}, ...]` | 纯动态密钥数组（`740` 条，不含主密钥） | [`fmodel_keys.json`](https://raw.githubusercontent.com/BaiNingBing673/silver-palace-keys/refs/heads/main/fmodel_keys.json) |
+| [`keys.txt`](keys.txt) | `<file> \| <GUID> \| <key>` | `1,883` 个归档逐行完整对照表 | [`keys.txt`](https://raw.githubusercontent.com/BaiNingBing673/silver-palace-keys/refs/heads/main/keys.txt) |
 
 - **静态主密钥**（GUID `00000000000000000000000000000000`）：
   ```text

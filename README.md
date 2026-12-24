@@ -2,9 +2,9 @@
 
 **English** | [简体中文](README.zh-CN.md) | [Tiếng Việt](README.vi.md)
 
-[![Build](https://img.shields.io/badge/Build-1.0.1.16%20(Global)-2ea44f?style=flat-square)](https://github.com/BaiNingBing673/silver-palace-keys/releases/tag/v1.0.1.16)
-[![Keys](https://img.shields.io/badge/Dynamic%20Keys-678%20%2B%20Main-0969da?style=flat-square)](aes_endpoint.json)
-[![Archives](https://img.shields.io/badge/Archives-1%2C691%20(100%25)-0969da?style=flat-square)](keys.txt)
+[![Build](https://img.shields.io/badge/Build-1.0.1.21%20(Global)-2ea44f?style=flat-square)](https://github.com/BaiNingBing673/silver-palace-keys/releases/tag/v1.0.1.21)
+[![Keys](https://img.shields.io/badge/Dynamic%20Keys-740%20%2B%20Main-0969da?style=flat-square)](aes_endpoint.json)
+[![Archives](https://img.shields.io/badge/Archives-1%2C883%20(100%25)-0969da?style=flat-square)](keys.txt)
 [![Engine](https://img.shields.io/badge/Engine-UE%205.4%20(IoStore)-6e7681?style=flat-square)](https://github.com/FabianFG/CUE4Parse)
 [![License](https://img.shields.io/badge/License-CC0--1.0-6e7681?style=flat-square)](LICENSE)
 
@@ -18,27 +18,28 @@ Verified **Silver Palace AES Keys** archive for **Silver Palace** (Elementa / Ha
 
 | Region | Game Build | Pkg Ver | Updated | Archives (`.pak` / `.utoc`) | Dynamic Keys | Verification | Snapshot |
 |---|---|---|---|---:|---:|---|---|
-| **PC Global** (`glb_release`) | `1.0.1.16` | `1.0.1.0` | `2026-12-20` | `1,691` (`855` / `836`) | `678` (+ main) | Verified (`0` missing) | [Latest (`root`)](.) · [`builds/global/1.0.1.16`](builds/global/1.0.1.16) · [`v1.0.1.16`](https://github.com/BaiNingBing673/silver-palace-keys/releases/tag/v1.0.1.16) |
+| **PC Global** (`glb_release`) | `1.0.1.21` | `1.0.1.0` | `2026-12-24` | `1,883` (`953` / `930`) | `740` (+ main) | Verified (`0` missing) | [Latest (`root`)](.) · [`builds/global/1.0.1.21`](builds/global/1.0.1.21) · [`v1.0.1.21`](https://github.com/BaiNingBing673/silver-palace-keys/releases/tag/v1.0.1.21) |
+| **PC Global** (`glb_release`) | `1.0.1.16` | `1.0.1.0` | `2026-12-20` | `1,691` (`855` / `836`) | `678` (+ main) | Verified (`0` missing) | [`builds/global/1.0.1.16`](builds/global/1.0.1.16) · [`v1.0.1.16`](https://github.com/BaiNingBing673/silver-palace-keys/releases/tag/v1.0.1.16) |
 | **PC Global** | `1.0.1.3` | — | `2026-12-15` | `1,430` (`718` / `712`) | `593` (+ main) | Verified (`0` missing) | [`builds/global/1.0.1.3`](builds/global/1.0.1.3) · [`v1.0.1.3-r2`](https://github.com/BaiNingBing673/silver-palace-keys/releases/tag/v1.0.1.3-r2) |
 
 Machine-readable build registry: [`builds/index.json`](builds/index.json).
 
-### Build `1.0.1.16` Breakdown
-- **Total archives:** `1,691` (`855` `.pak` + `836` `.utoc`)
-- **Encryption split:** `1,396` verified encrypted (`585` main static key + `1,106` dynamic per-package entries) · `295` unencrypted
-- **Unique dynamic key GUIDs:** `678` · **Missing / failed:** `0`
+### Build `1.0.1.21` Breakdown
+- **Total archives:** `1,883` (`953` `.pak` + `930` `.utoc`)
+- **Encryption split:** `1,581` verified encrypted (`650` main static key + `1,233` dynamic per-package entries) · `302` unencrypted
+- **Unique dynamic key GUIDs:** `740` · **Missing / failed:** `0`
 
 ---
 
 ## Data Formats
 
-Root files always mirror the latest verified Global build (`1.0.1.16`) at stable URLs so existing FModel configurations and scripts never break:
+Root files always mirror the latest verified Global build (`1.0.1.21`) at stable URLs so existing FModel configurations and scripts never break:
 
 | File | Format | Contents | Raw URL (`main`) |
 |---|---|---|---|
-| [`aes_endpoint.json`](aes_endpoint.json) | `[mainKey, [{guid, key, name}, ...]]` | Main static key + `678` dynamic keys for FModel Dynamic AES | [`aes_endpoint.json`](https://raw.githubusercontent.com/BaiNingBing673/silver-palace-keys/refs/heads/main/aes_endpoint.json) |
-| [`fmodel_keys.json`](fmodel_keys.json) | `[{guid, key, name}, ...]` | Dynamic key list (`678` entries, without main key) | [`fmodel_keys.json`](https://raw.githubusercontent.com/BaiNingBing673/silver-palace-keys/refs/heads/main/fmodel_keys.json) |
-| [`keys.txt`](keys.txt) | `<file> \| <GUID> \| <key>` | Complete `1,691`-line per-archive reference | [`keys.txt`](https://raw.githubusercontent.com/BaiNingBing673/silver-palace-keys/refs/heads/main/keys.txt) |
+| [`aes_endpoint.json`](aes_endpoint.json) | `[mainKey, [{guid, key, name}, ...]]` | Main static key + `740` dynamic keys for FModel Dynamic AES | [`aes_endpoint.json`](https://raw.githubusercontent.com/BaiNingBing673/silver-palace-keys/refs/heads/main/aes_endpoint.json) |
+| [`fmodel_keys.json`](fmodel_keys.json) | `[{guid, key, name}, ...]` | Dynamic key list (`740` entries, without main key) | [`fmodel_keys.json`](https://raw.githubusercontent.com/BaiNingBing673/silver-palace-keys/refs/heads/main/fmodel_keys.json) |
+| [`keys.txt`](keys.txt) | `<file> \| <GUID> \| <key>` | Complete `1,883`-line per-archive reference | [`keys.txt`](https://raw.githubusercontent.com/BaiNingBing673/silver-palace-keys/refs/heads/main/keys.txt) |
 | [`builds/index.json`](builds/index.json) | JSON registry | Region, build, date, counts, and paths for all archived builds | [`builds/index.json`](https://raw.githubusercontent.com/BaiNingBing673/silver-palace-keys/refs/heads/main/builds/index.json) |
 
 - **Main static key** (GUID `00000000000000000000000000000000`):

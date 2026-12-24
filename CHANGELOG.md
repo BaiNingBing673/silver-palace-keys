@@ -5,6 +5,18 @@ Historical keychains are never overwritten; archived snapshots live under [`buil
 
 ---
 
+## [1.0.1.21] — 2026-12-24
+
+- **Region:** PC Global (`glb_release`)
+- **Game build:** `1.0.1.21` (package version `1.0.1.0`)
+- **Release tag:** [`v1.0.1.21`](https://github.com/BaiNingBing673/silver-palace-keys/releases/tag/v1.0.1.21)
+- **Extractor:** BaiNingBing673 (`SilverKeyDumper`)
+- **Coverage:** `1,883` archives (`953` `.pak` + `930` `.utoc`)
+  - `1,581` verified encrypted · `302` unencrypted
+  - `650` main static key (`00000000000000000000000000000000`)
+  - `1,233` per-archive entries across `740` unique dynamic key GUIDs
+  - `0` missing · `0` failed verification
+
 ## [1.0.1.16] — 2026-12-20
 
 - **Region:** PC Global (`glb_release`)

@@ -9,7 +9,7 @@
   "package_version": "1.0.1.0",
   "release_date": "2026-12-20",
   "release_tag": "v1.0.1.16",
-  "status": "latest",
+  "status": "archived",
   "verification_status": "verified",
   "extractor": "BaiNingBing673",
   "extraction_method": "Live PC client runtime keychain dump + directory index decryption check",

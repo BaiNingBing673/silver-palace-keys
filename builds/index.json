@@ -4,13 +4,27 @@
   "license": "CC0-1.0",
   "maintainer": "BaiNingBing673",
   "latest": {
-    "global": "1.0.1.16"
+    "global": "1.0.1.21"
   },
   "root_mirrors": {
     "region": "global",
-    "build": "1.0.1.16"
+    "build": "1.0.1.21"
   },
   "builds": [
+    {
+      "region": "global",
+      "region_label": "PC Global (glb_release)",
+      "build": "1.0.1.21",
+      "package_version": "1.0.1.0",
+      "release_date": "2026-12-24",
+      "release_tag": "v1.0.1.21",
+      "status": "latest",
+      "verification_status": "verified",
+      "path": "builds/global/1.0.1.21",
+      "archive_count": 1883,
+      "dynamic_key_count": 740,
+      "extractor": "BaiNingBing673"
+    },
     {
       "region": "global",
       "region_label": "PC Global (glb_release)",
@@ -18,7 +32,7 @@
       "package_version": "1.0.1.0",
       "release_date": "2026-12-20",
       "release_tag": "v1.0.1.16",
-      "status": "latest",
+      "status": "archived",
       "verification_status": "verified",
       "path": "builds/global/1.0.1.16",
       "archive_count": 1691,

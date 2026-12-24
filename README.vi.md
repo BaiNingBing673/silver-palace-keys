@@ -2,9 +2,9 @@
 
 [English](README.md) | [简体中文](README.zh-CN.md) | **Tiếng Việt**
 
-[![Build](https://img.shields.io/badge/Build-1.0.1.16%20(Global)-2ea44f?style=flat-square)](https://github.com/BaiNingBing673/silver-palace-keys/releases/tag/v1.0.1.16)
-[![Keys](https://img.shields.io/badge/Dynamic%20Keys-678%20%2B%20Main-0969da?style=flat-square)](aes_endpoint.json)
-[![Archives](https://img.shields.io/badge/Archives-1%2C691%20(100%25)-0969da?style=flat-square)](keys.txt)
+[![Build](https://img.shields.io/badge/Build-1.0.1.21%20(Global)-2ea44f?style=flat-square)](https://github.com/BaiNingBing673/silver-palace-keys/releases/tag/v1.0.1.21)
+[![Keys](https://img.shields.io/badge/Dynamic%20Keys-740%20%2B%20Main-0969da?style=flat-square)](aes_endpoint.json)
+[![Archives](https://img.shields.io/badge/Archives-1%2C883%20(100%25)-0969da?style=flat-square)](keys.txt)
 [![Engine](https://img.shields.io/badge/Engine-UE%205.4%20(IoStore)-6e7681?style=flat-square)](https://github.com/FabianFG/CUE4Parse)
 [![License](https://img.shields.io/badge/License-CC0--1.0-6e7681?style=flat-square)](LICENSE)
 
@@ -18,27 +18,28 @@ Kho lưu trữ **Silver Palace AES Keys** dành cho **Silver Palace** (Elementa 
 
 | Khu vực | Game Build | Pkg Ver | Cập nhật | Tổng Archive (`.pak` / `.utoc`) | Dynamic Keys | Trạng thái | Bản lưu |
 |---|---|---|---|---:|---:|---|---|
-| **PC Global** (`glb_release`) | `1.0.1.16` | `1.0.1.0` | `2026-12-20` | `1,691` (`855` / `836`) | `678` (+ main) | Đã xác minh (`0` thiếu) | [Mới nhất (`root`)](.) · [`builds/global/1.0.1.16`](builds/global/1.0.1.16) · [`v1.0.1.16`](https://github.com/BaiNingBing673/silver-palace-keys/releases/tag/v1.0.1.16) |
+| **PC Global** (`glb_release`) | `1.0.1.21` | `1.0.1.0` | `2026-12-24` | `1,883` (`953` / `930`) | `740` (+ main) | Đã xác minh (`0` thiếu) | [Mới nhất (`root`)](.) · [`builds/global/1.0.1.21`](builds/global/1.0.1.21) · [`v1.0.1.21`](https://github.com/BaiNingBing673/silver-palace-keys/releases/tag/v1.0.1.21) |
+| **PC Global** (`glb_release`) | `1.0.1.16` | `1.0.1.0` | `2026-12-20` | `1,691` (`855` / `836`) | `678` (+ main) | Đã xác minh (`0` thiếu) | [`builds/global/1.0.1.16`](builds/global/1.0.1.16) · [`v1.0.1.16`](https://github.com/BaiNingBing673/silver-palace-keys/releases/tag/v1.0.1.16) |
 | **PC Global** | `1.0.1.3` | — | `2026-12-15` | `1,430` (`718` / `712`) | `593` (+ main) | Đã xác minh (`0` thiếu) | [`builds/global/1.0.1.3`](builds/global/1.0.1.3) · [`v1.0.1.3-r2`](https://github.com/BaiNingBing673/silver-palace-keys/releases/tag/v1.0.1.3-r2) |
 
 Danh mục build dạng JSON: [`builds/index.json`](builds/index.json).
 
-### Chi tiết bản `1.0.1.16`
-- **Tổng số archive:** `1,691` (`855` `.pak` + `836` `.utoc`)
-- **Phân bổ mã hóa:** `1,396` archive có mã hóa đã kiểm chứng (`585` dùng main static key + `1,106` dùng key theo từng gói) · `295` archive không mã hóa
-- **Số GUID động duy nhất:** `678` · **Thiếu / lỗi xác minh:** `0`
+### Chi tiết bản `1.0.1.21`
+- **Tổng số archive:** `1,883` (`953` `.pak` + `930` `.utoc`)
+- **Phân bổ mã hóa:** `1,581` archive có mã hóa đã kiểm chứng (`650` dùng main static key + `1,233` dùng key theo từng gói) · `302` archive không mã hóa
+- **Số GUID động duy nhất:** `740` · **Thiếu / lỗi xác minh:** `0`
 
 ---
 
 ## Định Dạng Dữ Liệu & URL Ổn Định
 
-Các file ở thư mục gốc luôn phản ánh bản mới nhất đã xác minh (`1.0.1.16`) để không làm hỏng URL tích hợp sẵn:
+Các file ở thư mục gốc luôn phản ánh bản mới nhất đã xác minh (`1.0.1.21`) để không làm hỏng URL tích hợp sẵn:
 
 | File | Cấu trúc | Nội dung | Raw URL (`main`) |
 |---|---|---|---|
-| [`aes_endpoint.json`](aes_endpoint.json) | `[mainKey, [{guid, key, name}, ...]]` | Main static key + `678` dynamic keys cho FModel Dynamic AES | [`aes_endpoint.json`](https://raw.githubusercontent.com/BaiNingBing673/silver-palace-keys/refs/heads/main/aes_endpoint.json) |
-| [`fmodel_keys.json`](fmodel_keys.json) | `[{guid, key, name}, ...]` | Danh sách `678` dynamic keys (không kèm main key) | [`fmodel_keys.json`](https://raw.githubusercontent.com/BaiNingBing673/silver-palace-keys/refs/heads/main/fmodel_keys.json) |
-| [`keys.txt`](keys.txt) | `<file> \| <GUID> \| <key>` | Danh sách đầy đủ `1,691` dòng cho từng file `.pak`/`.utoc` | [`keys.txt`](https://raw.githubusercontent.com/BaiNingBing673/silver-palace-keys/refs/heads/main/keys.txt) |
+| [`aes_endpoint.json`](aes_endpoint.json) | `[mainKey, [{guid, key, name}, ...]]` | Main static key + `740` dynamic keys cho FModel Dynamic AES | [`aes_endpoint.json`](https://raw.githubusercontent.com/BaiNingBing673/silver-palace-keys/refs/heads/main/aes_endpoint.json) |
+| [`fmodel_keys.json`](fmodel_keys.json) | `[{guid, key, name}, ...]` | Danh sách `740` dynamic keys (không kèm main key) | [`fmodel_keys.json`](https://raw.githubusercontent.com/BaiNingBing673/silver-palace-keys/refs/heads/main/fmodel_keys.json) |
+| [`keys.txt`](keys.txt) | `<file> \| <GUID> \| <key>` | Danh sách đầy đủ `1,883` dòng cho từng file `.pak`/`.utoc` | [`keys.txt`](https://raw.githubusercontent.com/BaiNingBing673/silver-palace-keys/refs/heads/main/keys.txt) |
 
 - **Main static key** (GUID `00000000000000000000000000000000`):
   ```text
